@@ -1,0 +1,30 @@
+[
+  {
+    "content": "Set up fonts (Instrument Serif, Inter, JetBrains Mono) and global design tokens",
+    "status": "completed"
+  },
+  {
+    "content": "Build Landing page with all required sections",
+    "status": "completed"
+  },
+  {
+    "content": "Build Nav with scroll blur + Dashboard mockup in hero",
+    "status": "completed"
+  },
+  {
+    "content": "Build Stats section with count-up animation on scroll",
+    "status": "completed"
+  },
+  {
+    "content": "Build How It Works, Features (3 blocks), Testimonial, Final CTA, Footer",
+    "status": "completed"
+  },
+  {
+    "content": "Create /dashboard placeholder route (as per problem statement)",
+    "status": "completed"
+  },
+  {
+    "content": "Verify preview at desktop + mobile viewports (done via screenshots)",
+    "status": "completed"
+  }
+]
