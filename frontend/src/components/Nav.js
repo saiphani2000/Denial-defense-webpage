@@ -47,12 +47,12 @@ export default function Nav() {
         </nav>
 
         <div className="hidden md:flex items-center gap-2">
-          <a href="#signin" className="dd-btn dd-btn-ghost" data-testid="nav-signin">
+          <Link to="/coming-soon" className="dd-btn dd-btn-ghost" data-testid="nav-signin">
             Sign In
-          </a>
-          <a href="#get-started" className="dd-btn dd-btn-solid" data-testid="nav-get-started">
+          </Link>
+          <Link to="/coming-soon" className="dd-btn dd-btn-solid" data-testid="nav-get-started">
             Get Started
-          </a>
+          </Link>
         </div>
 
         <button
@@ -79,8 +79,20 @@ export default function Nav() {
               </a>
             ))}
             <div className="flex gap-2 pt-2">
-              <a href="#signin" className="dd-btn dd-btn-ghost flex-1">Sign In</a>
-              <a href="#get-started" className="dd-btn dd-btn-solid flex-1">Get Started</a>
+              <Link
+                to="/coming-soon"
+                className="dd-btn dd-btn-ghost flex-1"
+                onClick={() => setOpen(false)}
+              >
+                Sign In
+              </Link>
+              <Link
+                to="/coming-soon"
+                className="dd-btn dd-btn-solid flex-1"
+                onClick={() => setOpen(false)}
+              >
+                Get Started
+              </Link>
             </div>
           </div>
         </div>

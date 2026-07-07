@@ -1,30 +1,22 @@
 [
   {
-    "content": "Set up fonts (Instrument Serif, Inter, JetBrains Mono) and global design tokens",
+    "content": "Create /coming-soon page (clean, on-brand)",
     "status": "completed"
   },
   {
-    "content": "Build Landing page with all required sections",
+    "content": "Add Pricing section (3 tiers, editorial style)",
     "status": "completed"
   },
   {
-    "content": "Build Nav with scroll blur + Dashboard mockup in hero",
+    "content": "Add About section (story + values + team snippet)",
     "status": "completed"
   },
   {
-    "content": "Build Stats section with count-up animation on scroll",
+    "content": "Wire all CTA buttons + footer/nav links to real anchors or /coming-soon",
     "status": "completed"
   },
   {
-    "content": "Build How It Works, Features (3 blocks), Testimonial, Final CTA, Footer",
-    "status": "completed"
-  },
-  {
-    "content": "Create /dashboard placeholder route (as per problem statement)",
-    "status": "completed"
-  },
-  {
-    "content": "Verify preview at desktop + mobile viewports (done via screenshots)",
+    "content": "Verify buttons + routes end-to-end via screenshots",
     "status": "completed"
   }
 ]

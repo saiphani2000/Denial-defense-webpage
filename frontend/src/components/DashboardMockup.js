@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { FileText, Sparkles, CheckCircle2, ArrowUpRight } from "lucide-react";
 
 /**
@@ -97,12 +98,20 @@ export default function DashboardMockup() {
               </h4>
             </div>
             <div className="hidden md:flex gap-2">
-              <button className="dd-btn dd-btn-ghost !py-2 !px-3 !text-[12.5px]">
+              <Link
+                to="/coming-soon"
+                className="dd-btn dd-btn-ghost !py-2 !px-3 !text-[12.5px]"
+                data-testid="mockup-regenerate"
+              >
                 Regenerate
-              </button>
-              <button className="dd-btn dd-btn-solid !py-2 !px-3 !text-[12.5px]">
+              </Link>
+              <Link
+                to="/coming-soon"
+                className="dd-btn dd-btn-solid !py-2 !px-3 !text-[12.5px]"
+                data-testid="mockup-approve"
+              >
                 Approve <ArrowUpRight size={13} />
-              </button>
+              </Link>
             </div>
           </div>
 

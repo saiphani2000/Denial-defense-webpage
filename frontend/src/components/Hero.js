@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import DashboardMockup from "@/components/DashboardMockup";
 import { ArrowRight, ShieldCheck, Lock } from "lucide-react";
 
@@ -42,10 +43,10 @@ export default function Hero() {
           </p>
 
           <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3 dd-fade-up dd-delay-3">
-            <a href="#get-started" className="dd-btn dd-btn-solid" data-testid="hero-cta-primary">
+            <Link to="/coming-soon" className="dd-btn dd-btn-solid" data-testid="hero-cta-primary">
               Get Started
               <ArrowRight size={16} />
-            </a>
+            </Link>
             <a href="#how" className="dd-btn dd-btn-ghost" data-testid="hero-cta-secondary">
               See how it works
             </a>

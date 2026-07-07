@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 
 export default function FinalCTA() {
@@ -26,12 +27,12 @@ export default function FinalCTA() {
               your denials, our AI — zero commitment.
             </p>
             <div className="mt-9 flex flex-col sm:flex-row gap-3">
-              <a href="#demo" className="dd-btn dd-btn-invert" data-testid="final-cta-primary">
+              <Link to="/coming-soon" className="dd-btn dd-btn-invert" data-testid="final-cta-primary">
                 Book a live demo
                 <ArrowRight size={16} />
-              </a>
-              <a
-                href="#contact"
+              </Link>
+              <Link
+                to="/coming-soon"
                 className="dd-btn"
                 style={{
                   color: "#FAFAF8",
@@ -41,7 +42,7 @@ export default function FinalCTA() {
                 data-testid="final-cta-secondary"
               >
                 Talk to sales
-              </a>
+              </Link>
             </div>
             <div className="mt-8 flex items-center gap-4 text-[12.5px] text-[#B8CBD6] font-mono-nums">
               <span>HIPAA</span>

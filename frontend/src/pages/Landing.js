@@ -5,6 +5,8 @@ import SocialProof from "@/components/SocialProof";
 import Stats from "@/components/Stats";
 import HowItWorks from "@/components/HowItWorks";
 import Features from "@/components/Features";
+import Pricing from "@/components/Pricing";
+import About from "@/components/About";
 import Testimonial from "@/components/Testimonial";
 import FinalCTA from "@/components/FinalCTA";
 import Footer from "@/components/Footer";
@@ -18,6 +20,8 @@ export default function Landing() {
       <Stats />
       <HowItWorks />
       <Features />
+      <Pricing />
+      <About />
       <Testimonial />
       <FinalCTA />
       <Footer />

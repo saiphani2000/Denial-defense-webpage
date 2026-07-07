@@ -2,46 +2,67 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Logo from "@/components/Logo";
 
+/**
+ * Link entry shape:
+ *   { l: label, to: internal route, href: same-page anchor }
+ * Prefer internal route when set; else render an anchor.
+ */
 const columns = [
   {
     title: "Product",
     links: [
-      { l: "How it works", h: "#how" },
-      { l: "Features", h: "#features" },
-      { l: "Pricing", h: "#pricing" },
-      { l: "Security", h: "#security" },
-      { l: "Changelog", h: "#changelog" },
+      { l: "How it works", href: "#how" },
+      { l: "Features", href: "#features" },
+      { l: "Pricing", href: "#pricing" },
+      { l: "Security", to: "/coming-soon" },
+      { l: "Changelog", to: "/coming-soon" },
     ],
   },
   {
     title: "Company",
     links: [
-      { l: "About", h: "#about" },
-      { l: "Careers", h: "#careers" },
-      { l: "Press", h: "#press" },
-      { l: "Contact", h: "#contact" },
+      { l: "About", href: "#about" },
+      { l: "Careers", to: "/coming-soon" },
+      { l: "Press", to: "/coming-soon" },
+      { l: "Contact", to: "/coming-soon" },
     ],
   },
   {
     title: "Resources",
     links: [
-      { l: "Denial playbooks", h: "#playbooks" },
-      { l: "Payer research", h: "#research" },
-      { l: "Documentation", h: "#docs" },
-      { l: "Support", h: "#support" },
+      { l: "Denial playbooks", to: "/coming-soon" },
+      { l: "Payer research", to: "/coming-soon" },
+      { l: "Documentation", to: "/coming-soon" },
+      { l: "Support", to: "/coming-soon" },
     ],
   },
   {
     title: "Legal",
     links: [
-      { l: "Privacy", h: "#privacy" },
-      { l: "Terms", h: "#terms" },
-      { l: "HIPAA notice", h: "#hipaa" },
-      { l: "BAA", h: "#baa" },
-      { l: "Trust center", h: "#trust" },
+      { l: "Privacy", to: "/coming-soon" },
+      { l: "Terms", to: "/coming-soon" },
+      { l: "HIPAA notice", to: "/coming-soon" },
+      { l: "BAA", to: "/coming-soon" },
+      { l: "Trust center", to: "/coming-soon" },
     ],
   },
 ];
+
+function FooterLink({ item }) {
+  const cls = "text-[14px] text-[#1A1A1A] hover:text-[#1E3A5F] transition-colors";
+  if (item.to) {
+    return (
+      <Link to={item.to} className={cls}>
+        {item.l}
+      </Link>
+    );
+  }
+  return (
+    <a href={item.href} className={cls}>
+      {item.l}
+    </a>
+  );
+}
 
 export default function Footer() {
   return (
@@ -67,12 +88,7 @@ export default function Footer() {
               <ul className="mt-4 space-y-2.5">
                 {c.links.map((l) => (
                   <li key={l.l}>
-                    <a
-                      href={l.h}
-                      className="text-[14px] text-[#1A1A1A] hover:text-[#1E3A5F] transition-colors"
-                    >
-                      {l.l}
-                    </a>
+                    <FooterLink item={l} />
                   </li>
                 ))}
               </ul>
@@ -86,7 +102,7 @@ export default function Footer() {
           </div>
           <div className="flex items-center gap-4 font-mono-nums">
             <Link to="/dashboard" className="hover:text-[#1E3A5F]">Go to app ↗</Link>
-            <a href="#status" className="hover:text-[#1E3A5F]">Status</a>
+            <Link to="/coming-soon" className="hover:text-[#1E3A5F]">Status</Link>
             <a href="mailto:hello@denialdefense.ai" className="hover:text-[#1E3A5F]">
               hello@denialdefense.ai
             </a>
